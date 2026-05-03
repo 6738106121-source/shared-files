@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venue Booking</title>
+</head>
+<body>
+    <form action="" method="POST">
+        <h1>Book your venue</h1>
+        <!-- Venue Selection -->
+        <label for="venue">Select Venue:</label>
+        <select id="venue" name="venue" required>
+            <option value="bloom-pavilion">The Bloom Pavilion</option>
+            <option value="spark-space">Spark Space</option>
+            <option value="grand-table">The Grand Table</option>
+        </select>
+
+        <!-- Name Inputs -->
+        <div class="row">
+            <div>
+                <label for="name">First Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div>
+                <label for="lastname">Last Name:</label>
+                <input type="text" id="lastname" name="lastname" required>
+            </div>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="row">
+            <div>
+                <label for="contact">Contact Number:</label>
+                <input type="text" id="contact" name="contact" required>
+            </div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+        </div>
+
+        <!-- Date Inputs -->
+        <div class="row">
+            <div>
+                <label for="from-date">From Date:</label>
+                <input type="date" id="from-date" name="from_date" required>
+            </div>
+            <div>
+                <label for="to-date">To Date:</label>
+                <input type="date" id="to-date" name="to_date" required>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div style="margin-top: 20px;">
+            <button type="submit">Submit</button>
+            <button type="reset">Cancel</button>
+        </div>
+    </form>
+</body>
+</html>

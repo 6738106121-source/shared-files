@@ -1,0 +1,39 @@
+html, body {
+    margin: 0;
+    padding: 0;
+  }
+
+.banner {
+    display: block;
+    margin: 0;
+    width: 100%;
+    height: 50vh;
+    position: relative;
+}
+
+.bannerImg {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    object-fit: cover;
+}
+
+.bannerText {
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 20;
+    text-align: center;
+    color: white;
+    position: absolute;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.bodyContent {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+}
+
+td img {
+    border-radius: 8px;
+}
