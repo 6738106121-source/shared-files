@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venue Booking</title>
+</head>
+<body>
+    <h1>Book your venue</h1>
+    <form action="" method="POST">
+        <p><label for="venue">Select Venue:</label>
+        <select id="venue" name="venue" required>
+            <option value="bloom-pavilion">The Bloom Pavilion</option>
+            <option value="spark-space">Spark Space</option>
+            <option value="grand-table">The Grand Table</option>
+        </select>
+        </p>
+        <p>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="lastname">Last Name:</label>
+            <input type="text" id="lastname" name="lastname" required>
+        </p>
+        <p>
+            <label for="contact">Contact Number:</label>
+            <input type="tel" id="contact" name="contact" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="email">
+        </p>
+        <p>
+            <label for="from-date">From Date:</label>
+            <input type="date" id="from-date" name="from-date">
+            <label for="to-date">To Date:</label>
+            <input type="date" id="to-date" name="to-date">
+        </p>
+        <button type="submit">Submit</button>
+        <button type="reset">Cancel</button>
+    </form>
+</body>
+</html>
+
